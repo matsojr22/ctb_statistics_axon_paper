@@ -1,0 +1,6 @@
+# CTB layer statistics (run_ctb_layer_stats.py)
+pandas
+numpy
+scipy
+# Required for Tukey HSD post-hoc in New Table 1 & 2; script falls back to Mann-Whitney + Bonferroni if missing
+statsmodels
